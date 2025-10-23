@@ -1,1 +1,3 @@
 # Agricultural Chemical Application
+
+This project implements a Clarity smart contract for managing agricultural chemical applications. Built to streamline operations for chemical applicators, it handles application planning, equipment operations tracking, safety compliance verification, and effectiveness monitoring. The contract leverages Clarity maps for efficient data storage and uses principal-based authentication to ensure only authorized operators can manage their application plans. Designed with agricultural industry workflows in mind, this system provides transparent record-keeping for field applications, calibration verification, and post-application effectiveness tracking.
